@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spotify - Your Favourite Music is Here!</title>
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Font Awesome Icons -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Navigation Bar -->
+    <nav>
+        <ul>
+            <li class="brand">
+                <img src="logo.jpg" alt="Spotify Logo">Spotify
+            </li>
+            <li>HOME</li>
+            <li>ABOUT</li>
+        </ul>
+    </nav>
+
+    <!-- Main Music Container -->
+    <div class="container">
+        <div class="songList">
+            <h1>No Copyright Sounds</h1>
+
+            <!-- Song List Container -->
+            <div class="songItemContainer">
+
+                <div class="songItem">
+                    <img src="cover1.jpg" alt="CLOSER Cover">
+                    <span>CLOSER</span>
+                    <span class="songlistplay">
+                        <span class="timestamp">04:13</span>
+                        <i class="fa-regular fa-circle-play fa"></i>
+                    </span>
+                </div>
+
+                <div class="songItem">
+                    <img src="cover 3.png" alt="WHAT MAKES YOU BEAUTIFUL Cover">
+                    <span>WHAT MAKES YOU BEAUTIFUL</span>
+                    <span class="songlistplay">
+                        <span class="timestamp">04:13</span>
+                        <i class="fa-regular fa-circle-play fa"></i>
+                    </span>
+                </div>
+
+                <div class="songItem">
+                    <img src="cover4.jpg" alt="WILLOW Cover">
+                    <span>WILLOW</span>
+                    <span class="songlistplay">
+                        <span class="timestamp">04:13</span>
+                        <i class="fa-regular fa-circle-play fa"></i>
+                    </span>
+                </div>
+
+                <div class="songItem">
+                    <img src="cover6.jpg" alt="ONE LAST TIME Cover">
+                    <span>ONE LAST TIME</span>
+                    <span class="songlistplay">
+                        <span class="timestamp">04:13</span>
+                        <i class="fa-regular fa-circle-play fa"></i>
+                    </span>
+                </div>
+
+                <div class="songItem">
+                    <img src="cover5.jpg" alt="STARBOY Cover">
+                    <span>STARBOY</span>
+                    <span class="songlistplay">
+                        <span class="timestamp">04:13</span>
+                        <i class="fa-regular fa-circle-play fa"></i>
+                    </span>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <!-- Bottom Music Player -->
+    <div class="bottom">
+        <input type="range" name="range" id="myProgressBar" min="0" value="0" max="100">
+
+        <div class="icons">
+            <i class="fa-solid fa-backward-step fa-flip-horizontal fa-2x"></i>
+            <i class="fa-regular fa-circle-play fa-2x" id="masterPlay"></i>
+            <i class="fa-solid fa-forward-step fa-flip-horizontal fa-2x"></i>
+        </div>
+
+        <div class="songInfo">
+            <img src="gif2.gif" width="60px" alt="Playing Animation">
+        </div>
+    </div>
+    
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>

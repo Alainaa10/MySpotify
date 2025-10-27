@@ -1,0 +1,127 @@
+/* ✅ Always put @import rules at the very top */
+@import url('https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+/* === GENERAL STYLES === */
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: grey;
+}
+
+/* === NAVIGATION BAR === */
+nav {
+    font-family: 'Inter', sans-serif;
+}
+
+nav ul {
+    display: flex;
+    align-items: center;
+    list-style-type: none;
+    height: 50px;
+    background-color: black;
+    color: white;
+}
+
+nav ul li {
+    padding: 0 12px;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    font-weight: bolder;
+    font-size: 1.5rem;
+}
+
+.brand img {
+    width: 90px;
+    padding: 0 8px;
+}
+
+/* === MAIN CONTAINER === */
+.container {
+    display: flex;
+    
+    background-color: black;
+    background-image: url('background.jpg');
+    background-repeat: no-repeat;
+    background-position: 95% center; /* move to right side */
+    background-size: 560px auto; /* control image size (width x height) */
+    flex-direction: column;
+    align-items: flex-start;
+    min-height: 66vh;
+    width: 70%;
+    margin: 45px auto;
+    padding: 20px;
+    background-color: black;
+    color: white;
+    font-family: 'Nunito', sans-serif;
+    border-radius: 20px;
+}
+
+/* === SONG LIST === */
+.songItemContainer {
+    margin-top: 50px;
+    width: 100%;
+    gap: 25px;
+}
+
+.songItem {
+    height: 55px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    padding: 0 20px;
+    margin: 10px 0;
+    background-color: white;
+    color: black;
+    border-radius: 50px;
+}
+
+.songItem img {
+    width: 45px;
+    border-radius: 34px;
+    margin: 0 23px;
+}
+
+
+
+.timestamp {
+    margin: 0 50px;
+    cursor: pointer;
+}
+
+.timestamp i {
+    cursor: pointer;
+}
+
+/* === BOTTOM MUSIC PLAYER === */
+.bottom {
+    position: sticky;
+    bottom: 5;
+    height: 94px;
+    background-color: black;
+    color: aliceblue;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.icons {
+    margin-top: 10px;
+}
+
+.icons i {
+    cursor: pointer;
+}
+
+#myProgressBar {
+    width: 80vw;
+    cursor:pointer;
+}
